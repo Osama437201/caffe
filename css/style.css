@@ -1,0 +1,136 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: cursive;
+}
+.header{
+    background-image: url(../images/slider-image1.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 650px;
+     align-items: flex-start;
+    padding-top: 20px;
+   
+}
+.navbar-brand{
+        margin-left: 119px;
+    margin-top: 6px;
+    font-size: 26px;
+}
+.navbar-collapse{
+        margin-top: 6px;
+    font-size: 22px;
+    margin-left: 178px;
+    margin-right: 13px;
+}
+.navbar-button{
+    margin-right: 55px;
+}
+.header-content h5{
+        font-size: 18px;
+    letter-spacing: 1px;
+    word-spacing: 1px;
+    margin-bottom: 10px;
+}
+.header-content h2{
+font-size: 45px;
+    margin-bottom: 33px;
+    margin-top: 8px;
+}
+.content h6{
+       margin-top: 23px;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+.content h2{
+  font-size: 37px;
+    margin-top: 22px;
+    margin-bottom: 17px;
+}
+.content h5{
+    font-size: 17px;
+    margin-top: 19px
+}
+.content-img{
+    width: 100%;
+    height: auto;
+    margin-top: 20px;
+}
+
+.chef{
+    background-color: #f9f9f9;
+    margin-top: 100px;
+    text-align: center;
+    justify-content: center;
+}
+.chef h2{
+        margin-top: 50px;
+    margin-bottom: 20px;
+    font-size: 38px;
+    letter-spacing: 2px;
+}
+.chef h6{
+        font-size: 14px;
+    letter-spacing: 2px;
+    margin-top: 23px;
+    margin-bottom: 37px;
+}
+
+.chef-img h3{
+    font-size: 24px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+.chef-img p{
+        font-size: 10px;
+    letter-spacing: 2px;
+    margin-top: 13px;
+}
+
+.Menu h2{
+        font-size: 33px;
+    letter-spacing: 2px;
+    margin-top: 100px;
+    margin-bottom: 18px;
+}
+.Menu h6{
+        font-size: 10px;
+    letter-spacing: 2px;
+    margin-top: -7px;
+    margin-bottom: 40px;
+}
+
+.Menu .col-md-4{
+    padding: 0;
+}
+.Menu img{
+    display: block;
+    width: 100%;
+}
+
+.Testimonials{
+    background-image: url(../images/testimonial-bg.jpg);
+    background-position: center;
+    background-size: cover;
+    height: 400px;
+    text-align: center;
+    color: white;
+    justify-content: center;
+}
+.Testimonials h2{
+       font-size: 26px;
+    letter-spacing: 2px;
+    margin-bottom: -62px;
+    padding: 100px;
+}
+.Testimonials h5{
+        font-size: 15px;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+.End{
+        text-align: center;
+    justify-content: center;
+    padding: 155px;
+    letter-spacing: 5px
+}
